@@ -2,7 +2,7 @@
   "versionCode": 35,
   "versionName": "1.35",
   "apkUrl": "https://github.com/wzalxh/Marine-app/releases/download/v1.35/marine-1.35.apk",
-  "sha256": "8fcdbf3587b62ac35b60cba9b849c39a967aada5defd11d7d9c70c6e40e01dad",
+  "sha256": "c02f1e2c5bff749a843efba4fcc11b29206541d3cb8af246db3a0689e48f11b5",
   "sizeBytes": 122151144,
   "changelog": "1.35：新增应用内检查更新（自动检测新版本、应用内下载、sha256 与签名校验后安装）。",
   "minVersionCode": 0
