@@ -1,9 +1,0 @@
-{
-  "versionCode": 36,
-  "versionName": "1.36",
-  "apkUrl": "https://github.com/wzalxh/Marine-app/releases/download/v1.36/marine-1.36.apk",
-  "sha256": "5a52e3c756d87b64572b236d2217f025bdb637cc7d2e0871d635fea4f35d1f42",
-  "sizeBytes": 122155240,
-  "changelog": "1.36：问答题新增收藏夹——单词收藏 + 题目收藏，各自独立列表；单词浮窗和练习页标题栏可一键收藏。",
-  "minVersionCode": 0
-}
